@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h2>User Registration</h2>
+        
+        <form action="Register" method="post">
+            <pre>
+                
+<input type="text" name="name" placeholder="Enter name">
+<input type="email" name="email" placeholder="Enter email">
+<input type="text" name="mob" pattern="[6789][0-9]{9}" placeholder="Enter mobile">
+<input type="text" id="pwd1" name="pwd" placeholder="Enter password">
+<input type="text" id="pwd2"  placeholder="Enter Confirm password"><span style="color:red" id="one"></span>
+      <input type="submit" value="Register" onclick="return valid()">
+            </pre>
+        </form>
+        <script>
+    function valid()
+    {
+      pwd1=document.getElementById("pwd1").value;
+      pwd2=document.getElementById("pwd2").value;  
+    
+    if(pwd1==pwd2)
+    {
+        return true;
+    }
+    else
+    {
+       document.getElementById("one").innerHTML="Password and confirm password not match"; 
+        return false;
+    }
+    
+    }
+    </script>
+    </body>
+</html>
